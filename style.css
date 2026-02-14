@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #87CEEB; /* Sky Blue */
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 340px;
+    background: #B0E0E6;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+#display {
+    width: 100%;
+    height: 70px;
+    font-size: 28px;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    background:blue;
+    color: white;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #444;
+}
+
+/* Operator buttons */
+.operator {
+    background: #00BFFF; /* Deep Sky Blue */
+    color: white;
+}
+
+.operator:hover {
+    background: #009acd;
+}
+
+/* Equal button */
+.equal {
+    background: #1E90FF; /* Dodger Blue */
+    color: white;
+    grid-column: span 2;
+}
+
+.equal:hover {
+    background: #187bcd;
+}
+
+/* Clear button */
+.clear {
+    background: #5DADE2; /* Soft Sky Blue */
+}
+
+.clear:hover {
+    background: #3498db;
+}
+
+/* Delete button */
+.delete {
+    background: #85C1E9; /* Light Sky Blue */
+}
+
+.delete:hover {
+    background: #5dade2;
+}
+
+/* Normal number buttons */
+button {
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #E3F2FD; /* Very Light Sky Blue */
+    color: #0d47a1;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #BBDEFB;
+}
